@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BARCOM · Interactive demo</title>
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+
+<meta name="description" content="BARCOM — Barangay Complaint Management System para sa Paliparan I, II at III, Lungsod ng Dasmariñas, Cavite.">
+<link rel="stylesheet" href="css/ds.css">
+<link rel="stylesheet" href="css/barcom.css">
+<link rel="stylesheet" href="../demo.css"><script src="../barcom.js" defer></script></head>
+<body class="public-layout">
+
+<header class="app-header">
+  <a class="brand" href="">
+    <img class="brand-logo" src="images/barcom-logo-96.png"
+         alt="" width="40" height="40">
+    <span class="brand-text">
+      <span class="brand-name">BARCOM</span>
+      <span class="brand-tagline">Barangay Complaint Management</span>
+    </span>
+  </a>
+
+  
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+  <label for="nav-toggle" class="nav-burger" aria-label="Buksan ang menu">
+    <span></span><span></span><span></span>
+  </label>
+
+  <nav class="app-nav"><a class="nav-link" href="#records">Track complaints</a></nav>
+
+  <div class="header-actions">
+    
+    <a href="#workspace" class="btn btn-primary">File a complaint</a></div></header><main class="ld-landing">
+
+  <!-- ══ 2 · Hero ═════════════════════════════════════════════════════════ -->
+  <section class="ld-hero">
+    <div class="ld-hero-main">
+      <span class="ld-eyebrow">Barangay Complaint Management System<br>
+        <span class="ld-eyebrow-sub">For the City of Dasmariñas</span></span>
+
+      <h1 class="ld-hero-title">Submit your complaint.<br>Follow every step.</h1>
+
+      <p class="ld-hero-lead">A clearer, easier way to submit, follow and process barangay complaints and incidents.</p>
+      <p class="ld-hero-sub">In BARCOM every complaint is recorded, examined and acted on with transparency, accountability and care for the community.</p>
+
+      <div class="ld-hero-actions">
+        <a class="btn btn-primary ld-btn-lg" href="#workspace">Magsimula</a>
+        <a class="btn btn-secondary ld-btn-lg" href="#records">Track a complaint</a>
+      </div>
+    </div>
+
+    <div class="ld-hero-side">
+      <img class="ld-hero-photo" src="images/city-hall-dasmarinas.jpg"
+           alt="Ang Dasmariñas City Hall, nakikita mula sa itaas"
+           width="1600" height="1014" fetchpriority="high">
+      <div class="ld-hero-card">
+        <span class="ld-eyebrow">How does it work?</span>
+        <h2 class="ld-hero-card-title">Tell us what happened.<br>We will guide you through the process.</h2>
+        <p>File a complaint or incident through a clear process. BARCOM helps with correct categorisation, review, processing and follow-up through to an appropriate completion.</p>
+        
+        
+        <ol class="ld-mini-flow" aria-label="Mga hakbang ng proseso">
+          <li><span class="ld-mini-n">1</span>Submit</li><li><span class="ld-mini-n">2</span>Review</li><li><span class="ld-mini-n">3</span>Validate</li><li><span class="ld-mini-n">4</span>Proceed</li><li><span class="ld-mini-n">5</span>Monitor</li><li><span class="ld-mini-n">6</span>Resolve / Refer</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+</main><section id="workspace" class="demo-shell"><a href="../../#projects">← Portfolio projects</a><h2>File a sample complaint</h2><p>Interactive demo with fictional data. Refresh to start again.</p><form id="file"><label>Complaint category<select id="category"><option>Street lighting</option><option>Waste collection</option><option>Noise concern</option></select></label><label>Location<select id="location"><option>Sample Street</option><option>Community park</option></select></label><button>File complaint</button></form><h3 id="records">Complaint tracker</h3><div id="rows"></div><p id="feedback" aria-live="polite"></p></section></body></html>
