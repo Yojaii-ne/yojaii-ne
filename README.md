@@ -4,7 +4,7 @@
 
 I’m a fourth-year Information Systems student at Kolehiyo Lungsod ng Dasmariñas in Cavite. I build database-backed applications and enjoy figuring out how a process works before writing the code for it.
 
-I’m seeking a **400-hour on-the-job training placement** in systems development, database management, or IT operations. [Visit my portfolio](https://rawcdn.githack.com/Yojaii-ne/yojaii-ne/41ff4d9d98a073e8af0e9188571ced926242a24a/docs/index.html) · [Email me](mailto:echanejoyceann1121@gmail.com)
+I’m seeking a **400-hour on-the-job training placement** in systems development, database management, or IT operations. [Visit my portfolio](https://yojaii-ne.github.io/yojaii-ne/) · [Email me](mailto:echanejoyceann1121@gmail.com)
 
 ## Selected projects
 
