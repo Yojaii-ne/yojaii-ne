@@ -192,3 +192,9 @@ dd { color: var(--body); font-size: .82rem; }
 }
 .source-hero { max-width: 700px; padding-block: 70px; }
 .source-hero .intro { margin-top: 18px; }
+
+.project-preview { display: block; position: relative; color: var(--ink); background: var(--paper); }
+.project-preview img { width: 100%; height: auto; }
+.project-preview span { display: block; padding: 6px 14px; border-bottom: 1px solid var(--line); font-size: .78rem; font-weight: 750; }
+.project-preview:hover span, .project-preview:focus-visible span { text-decoration: underline; }
+.project-preview:focus-visible { outline-offset: -3px; }
